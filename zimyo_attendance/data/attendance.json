@@ -1063,9 +1063,23 @@
       "shift_name": "IT Shift (Dubai)",
       "id": 76,
       "timestamp": "2026-12-16T21:27:23.651193"
+    },
+    {
+      "date": "2026-12-17",
+      "action": "status",
+      "uae_time": "2026-12-17 14:44:53",
+      "status_before": "CLOCKED_IN",
+      "result": "Still in work hours, clock-out window: 17:05-17:15",
+      "success": true,
+      "error": null,
+      "punch_in_time": null,
+      "punch_out_time": null,
+      "shift_name": "IT Shift (Dubai)",
+      "id": 77,
+      "timestamp": "2026-12-17T10:44:56.213837"
     }
   ],
-  "last_updated": "2026-12-16T21:27:23.651199",
+  "last_updated": "2026-12-17T10:44:56.213844",
   "metadata": {
     "created_at": "2026-09-30T18:09:59.709025",
     "version": "1.0"
